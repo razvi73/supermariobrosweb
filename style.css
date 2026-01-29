@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;    
+}   
+
+body {
+    background-image: url(img/what-is-space-milky-way-full-width.jpg);
+     color: wheat; 
+}
+
+    .logo{width: 120px;}
+    .logo img{width: 60px;
+    position: fixed;
+     margin-top: 100px;}
+
+    .menu{
+        padding: 20px;
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;  
+    }
+
+    .mainhero{
+        text-align: center;
+    }
+   
+    .hero{
+        font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        padding: 10px;;
+    }
+
+    .timeline{
+        padding: 5px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   }
+   .images{
+    padding: 5px;
+   }
+
+     #subtitle{padding: 10px;}
+
+     #subtitle-page{padding: 10px;}
+
+     .socials-page{padding: 20px;}
+      
+     #faq-support{padding: 5px;}
+
+     .faq-support-1{padding: 20px;}
+
+   #footer{
+    background-color: rgb(255, 255, 255);
+    border-top: 2px solid black;
+    color: black;
+   }
+
+   #river{padding: 10px;}
